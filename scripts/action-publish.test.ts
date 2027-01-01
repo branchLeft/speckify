@@ -435,8 +435,8 @@ describe('the publish-packed step', () => {
     expect(literal.stdout).not.toContain('::warning::');
   });
 
-  it('is documented: the README tells a consumer to write all three as literals, with an example', async () => {
-    const readme = await readFile(new URL('../README.md', import.meta.url), 'utf8');
+  it('is documented: the usage guide tells a consumer to write all three as literals, with an example', async () => {
+    const readme = await readFile(new URL('../docs/usage.md', import.meta.url), 'utf8');
     expect(readme).toMatch(/attestation-repo: \S+\/\S+/);
     expect(readme).toMatch(/attestation-signer-workflow: \S+\/\S+\/\.github\/workflows\/\S+\.yml/);
     expect(readme).toContain('attestation-source-ref: refs/heads/main');

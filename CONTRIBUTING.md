@@ -60,6 +60,5 @@ pnpm test -- src/e2e
 
 This bundles and plans `examples/pet-shelter` against a mocked "never
 published" registry state. It hands the bundled spec to
-`src/codegen/typescript` and `src/codegen/python` if they're present on
-your branch, and skips each with a logged reason if not — codegen and
-publishing are built on separate branches from this seam.
+`src/codegen/typescript` and `src/codegen/python`; the Python build is
+skipped, with a logged reason, when `uv` is not installed.
